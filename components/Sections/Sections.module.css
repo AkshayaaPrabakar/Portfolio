@@ -1,0 +1,63 @@
+/* Shared layout primitives for all content sections */
+
+.section {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: clamp(5rem, 12vh, 10rem) clamp(1.5rem, 6vw, 6.5rem);
+  background: var(--bg);
+}
+
+.inner {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+/* alternating soft background to add depth between bands */
+.alt {
+  background: linear-gradient(180deg, #05060a 0%, #0a0c12 50%, #05060a 100%);
+}
+
+.head {
+  margin-bottom: clamp(2.6rem, 6vh, 4.5rem);
+  max-width: 60ch;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--warm-soft);
+  margin-bottom: 1.2rem;
+}
+
+.eyebrow::before {
+  content: "";
+  width: 26px;
+  height: 1px;
+  background: linear-gradient(90deg, var(--warm), transparent);
+}
+
+.title {
+  font-size: clamp(1.9rem, 4.4vw, 3.1rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.08;
+}
+
+.titleAccent {
+  background: linear-gradient(120deg, #ffd9b8 0%, #ff944d 55%, #ff6a1f 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.lede {
+  margin-top: 1.3rem;
+  font-size: clamp(1rem, 1.4vw, 1.2rem);
+  line-height: 1.7;
+  color: var(--ink-dim);
+}
