@@ -15,16 +15,16 @@ export const profile = {
 
   // Short line for the hero (kept tight + cinematic)
   heroRole:
-    "Data engineer building large-scale pipelines, warehousing, and cloud infrastructure — and a software & AI engineer bringing LLMs, RAG, and agentic systems to production on top of them. Master’s in Computer Science at NYU.",
+    "Data engineer building large-scale pipelines, warehousing, and cloud infrastructure, and a software & AI engineer bringing LLMs, RAG, and agentic systems to production on top of them. M.S. Computer Science, NYU 2026.",
 
   // Longer generalized summary for the About section
   summary:
-    "I build the data foundations that production systems run on — large-scale ETL and streaming pipelines, warehousing, and cloud infrastructure — and layer applied AI on top, from LLMs and RAG to multi-agent workflows. I work across the full lifecycle: data preparation and retrieval, model integration, and rigorous evaluation, turning ideas into reliable, real-world software.",
+    "I build the data foundations that production systems run on, large-scale ETL and streaming pipelines, warehousing, and cloud infrastructure, and layer applied AI on top, from LLMs and RAG to multi-agent workflows. I work across the full lifecycle: data preparation and retrieval, model integration, and rigorous evaluation, turning ideas into reliable, real-world software.",
 
   // --- Contact -------------------------------------------------------------
   email: "ap9013@nyu.edu",
   phone: "+1 929 930 7244",
-  linkedin: "https://www.linkedin.com/in/akshayaa-prabakar-7b1979282/",
+  linkedin: "https://www.linkedin.com/in/akshayaa-prabakar/",
   linkedinLabel: "linkedin.com/in/akshayaa-prabakar",
 
   // --- Headline stats ------------------------------------------------------
@@ -32,26 +32,26 @@ export const profile = {
     { value: "3+", label: "Years building data & AI systems" },
     { value: "~300", label: "Grad students mentored as Head TA" },
     { value: "~40K", label: "Documents processed for LLM training" },
-    { value: "🏆", label: "MIT Bitcoin Hackathon — Community Prize" },
+    { value: "1", label: "Startup co-founded (NYU Leslie Entrepreneurial Institute)" },
   ],
 
   // --- What I do (generalized capability pillars) --------------------------
   pillars: [
     {
       title: "Data Engineering",
-      body: "Large-scale ETL and streaming pipelines on Spark, Kafka, and the cloud — Teradata & Snowflake warehousing with query tuning and orchestration at production scale.",
+      body: "Large-scale ETL and streaming pipelines on Spark, Kafka, and the cloud, plus Teradata & Snowflake warehousing with query tuning and orchestration at production scale.",
     },
     {
       title: "Applied GenAI & LLMs",
-      body: "RAG over vector databases, LLM fine-tuning and Domain-Adaptive Pre-Training, prompt engineering, and multi-modal (text + image) generation.",
+      body: "RAG over vector databases with automated retrieval evaluation, LLM fine-tuning and Domain-Adaptive Pre-Training, prompt engineering, and multi-modal generation.",
     },
     {
       title: "Agentic Systems",
-      body: "Multi-agent orchestration with LangChain, LangGraph, and LangSmith — tool-using agents (Claude, Hugging Face, Gemini) for multi-step automation.",
+      body: "Multi-agent orchestration with LangChain, LangGraph, and LangSmith, with tool-using agents (Claude, Hugging Face, Gemini) for multi-step automation.",
     },
     {
       title: "Trustworthy ML & Governance",
-      body: "Model evaluation, explainability, fairness/drift monitoring, and AI governance aligned to NIST risk frameworks and ISO 42001.",
+      body: "Automated validation gates, data quality frameworks, PII protection, and audit trails, aligned to NIST AI risk frameworks and ISO 42001.",
     },
   ],
 
@@ -94,6 +94,7 @@ export const profile = {
         "LLM Fine-Tuning",
         "Domain-Adaptive Pre-Training",
         "Prompt Engineering",
+        "Evaluation Harnesses",
         "Multi-Modal Generation",
         "Embeddings",
         "Vector Databases",
@@ -118,8 +119,6 @@ export const profile = {
         "TensorFlow",
         "PyTorch",
         "Model Evaluation",
-        "Explainability",
-        "Fairness / Drift Monitoring",
         "Synthetic Data Generation",
       ],
     },
@@ -141,15 +140,16 @@ export const profile = {
   experience: [
     {
       company: "CEARTscore",
-      role: "Software Engineering Intern",
+      role: "Software Engineer (Intern to Full Time)",
       location: "New York, NY",
-      period: "Jan 2026 – May 2026",
+      period: "Jan 2026 – Present",
       points: [
         "Built a RAG system over vector databases with embedding workflows, and multi-agent LLM workflows that automated multi-step document analysis and content generation, cutting manual analysis effort significantly.",
         "Designed and automated a multi-source data pipeline on Azure processing ~1,000 documents, with PII reduction, validation, secure storage, and preprocessing for model training.",
         "Prepared and processed a corpus of ~40K documents for domain-specific LLM fine-tuning and Domain-Adaptive Pre-Training.",
+        "Built an automated evaluation harness that runs on each pipeline execution, scoring RAG retrieval against known-good answers and surfacing what passed, what failed, and the retrieved output beside the expected one.",
       ],
-      tags: ["RAG", "LLM Agents", "Azure", "Fine-Tuning"],
+      tags: ["RAG", "LLM Agents", "Azure", "Fine-Tuning", "Evals"],
     },
     {
       company: "Block Convey",
@@ -165,11 +165,11 @@ export const profile = {
     },
     {
       company: "New York University",
-      role: "Graduate Teaching Assistant — Big Data (CS-GY-6513)",
+      role: "Graduate Teaching Assistant, Big Data (CS-GY-6513)",
       location: "New York, NY",
-      period: "Sep 2024 – May 2026",
+      period: "May 2025 – May 2026",
       points: [
-        "Head TA for three semesters; mentored nearly 300 graduate students in Hadoop, Spark, Dask, Kafka, and NoSQL, and guided dozens of project teams from proposal to final demonstration.",
+        "Head TA for the course; mentored nearly 300 graduate students in Hadoop, Spark, Dask, Kafka, and NoSQL, held TA hours and clarified queries, evaluated assignments with targeted feedback, and guided 200+ project teams from proposal to final demonstration.",
       ],
       tags: ["Spark", "Kafka", "Hadoop", "Mentorship"],
     },
@@ -184,24 +184,35 @@ export const profile = {
       ],
       tags: ["ETL", "Teradata", "Snowflake", "Control-M"],
     },
-    {
-      company: "IIT Madras",
-      role: "Project Associate",
-      location: "Chennai, India",
-      period: "Nov 2021 – Oct 2022",
-      points: [
-        "Built and optimized ML/DL models on large datasets, handling data preparation, feature engineering, and pipeline workflows to support research.",
-      ],
-      tags: ["ML/DL", "Feature Engineering", "Research"],
-    },
   ],
 
   // --- Projects ------------------------------------------------------------
   projects: [
     {
+      name: "Research-to-Podcast Pipeline",
+      blurb:
+        "An agentic pipeline that runs deep web research through Tavily with Perplexity fallback, generates a narrated analysis script via the Claude API, and auto-triggers ElevenLabs TTS to produce finished podcasts delivered to client teams. End to end with no human in the loop. The hard part was defining what “good” means for output nobody can grade.",
+      stack: ["Claude API", "Tavily", "ElevenLabs", "Multi-Agent", "Production"],
+      meta: "Production · Agentic",
+    },
+    {
+      name: "AI Context Engine",
+      blurb:
+        "An MCP-based system that routes AI-proposed code changes through simulated domain-expert personas, tiering scrutiny by risk and catching security, compliance, and team-standard violations before a PR is ever opened. Validated through 70+ B2B customer discovery interviews.",
+      stack: ["MCP", "Multi-Agent", "LangGraph", "Risk Tiering", "Governance"],
+      meta: "Co-founded · NYU Leslie Entrepreneurial Institute",
+    },
+    {
+      name: "Eclipse",
+      blurb:
+        "A policy-controlled treasury for autonomous AI agents, with deterministic spending rules and on-chain settlement backed by verifiable audit trails.",
+      stack: ["Autonomous Agents", "On-Chain Settlement", "Audit Trails"],
+      meta: "MIT Bitcoin Hackathon, Community Prize 🏆",
+    },
+    {
       name: "Enterprise ETL & Warehouse Optimization",
       blurb:
-        "Large-scale ETL pipelines feeding Teradata and Snowflake warehouses — built with Ab Initio, Informatica PowerCenter, and Control-M orchestration, with query tuning and stored-procedure design to keep production data processing fast and reliable.",
+        "Large-scale ETL pipelines feeding Teradata and Snowflake warehouses, built with Ab Initio, Informatica PowerCenter, and Control-M orchestration, with query tuning and stored-procedure design to keep production data processing fast and reliable.",
       stack: [
         "Teradata",
         "Snowflake",
@@ -210,26 +221,6 @@ export const profile = {
         "Control-M",
       ],
       meta: "Data Engineering · Production",
-    },
-    {
-      name: "AR Interactive Life Library",
-      blurb:
-        "A modular, memory-aware, multi-modal agentic pipeline where specialized agents handle context extraction, location/data retrieval, narrative prompt generation, and visual refinement — with usage-based billing for AI generation calls.",
-      stack: [
-        "LangChain",
-        "LangGraph",
-        "LangSmith",
-        "Hugging Face",
-        "Gemini Image Models",
-      ],
-      meta: "Multi-Agent · Multi-Modal",
-    },
-    {
-      name: "Eclipse",
-      blurb:
-        "A policy-controlled treasury for autonomous AI agents — deterministic spending rules and on-chain settlement backed by verifiable audit trails.",
-      stack: ["Autonomous Agents", "On-Chain Settlement", "Audit Trails"],
-      meta: "MIT Bitcoin Hackathon — Community Prize 🏆",
     },
   ],
 
@@ -251,7 +242,7 @@ export const profile = {
     },
   ],
 
-  certifications: ["SC-900 — Security, Compliance & Identity"],
+  certifications: ["SC-900, Security, Compliance & Identity"],
 };
 
 export default profile;

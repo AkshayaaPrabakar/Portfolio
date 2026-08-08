@@ -13,7 +13,7 @@ export default function Experience() {
           <span className={shared.eyebrow}>Experience</span>
           <h2 className={shared.title}>
             Three years across{" "}
-            <span className={shared.titleAccent}>data, ML & AI.</span>
+            <span className={shared.titleAccent}>data, AI & engineering.</span>
           </h2>
         </Reveal>
 
