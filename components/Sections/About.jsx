@@ -12,7 +12,7 @@ export default function About() {
         <Reveal className={shared.head}>
           <span className={shared.eyebrow}>About</span>
           <h2 className={shared.title}>
-            Data systems first —{" "}
+            Data systems first,{" "}
             <span className={shared.titleAccent}>intelligence on top.</span>
           </h2>
           <p className={shared.lede}>{profile.summary}</p>

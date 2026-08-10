@@ -43,8 +43,8 @@ export default function Contact() {
             <span className={shared.titleAccent}>engineering?</span>
           </h2>
           <p className={styles.ctaCopy}>
-            I’m open to roles and collaborations in data engineering — as well
-            as AI and software engineering. The fastest way to reach me is
+            I’m open to full-time roles in data engineering, AI, and software
+            engineering, anywhere in the US. The fastest way to reach me is
             email.
           </p>
 

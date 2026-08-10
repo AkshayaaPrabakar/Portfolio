@@ -43,7 +43,7 @@ export const profile = {
     },
     {
       title: "Applied GenAI & LLMs",
-      body: "RAG over vector databases with automated retrieval evaluation, LLM fine-tuning and Domain-Adaptive Pre-Training, prompt engineering, and multi-modal generation.",
+      body: "RAG over vector databases with automated retrieval evaluation, LLM fine-tuning and Domain-Adaptive Pre-Training, prompt engineering, and text-to-speech generation.",
     },
     {
       title: "Agentic Systems",
