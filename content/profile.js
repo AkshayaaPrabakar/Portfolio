@@ -22,8 +22,6 @@ export const profile = {
     "I build the data foundations that production systems run on, large-scale ETL and streaming pipelines, warehousing, and cloud infrastructure, and layer applied AI on top, from LLMs and RAG to multi-agent workflows. I work across the full lifecycle: data preparation and retrieval, model integration, and rigorous evaluation, turning ideas into reliable, real-world software.",
 
   // --- Contact -------------------------------------------------------------
-  email: "ap9013@nyu.edu",
-  phone: "+1 929 930 7244",
   linkedin: "https://www.linkedin.com/in/akshayaa-prabakar/",
   linkedinLabel: "linkedin.com/in/akshayaa-prabakar",
 

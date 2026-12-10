@@ -66,7 +66,9 @@ export default function Nav() {
       </nav>
 
       <a
-        href={`mailto:${profile.email}`}
+        href={profile.linkedin}
+        target="_blank"
+        rel="noopener noreferrer"
         className={styles.cta}
       >
         Get in touch

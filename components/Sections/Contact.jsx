@@ -6,8 +6,7 @@ import shared from "./Sections.module.css";
 import styles from "./Contact.module.css";
 
 export default function Contact() {
-  const { firstName, lastName, email, phone, linkedin, linkedinLabel } =
-    profile;
+  const { firstName, lastName, linkedin, linkedinLabel } = profile;
 
   return (
     <section id="contact" className={styles.wrap}>
@@ -45,28 +44,18 @@ export default function Contact() {
           <p className={styles.ctaCopy}>
             I’m open to full-time roles in data engineering, AI, and software
             engineering, anywhere in the US. The fastest way to reach me is
-            email.
+            LinkedIn.
           </p>
 
-          <a className={styles.mailBtn} href={`mailto:${email}`}>
-            {email}
+          <a
+            className={styles.mailBtn}
+            href={linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {linkedinLabel}
             <ArrowIcon />
           </a>
-
-          <div className={styles.links}>
-            <a href={`tel:${phone.replace(/\s+/g, "")}`} className={styles.link}>
-              {phone}
-            </a>
-            <span className={styles.sep}>·</span>
-            <a
-              href={linkedin}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={styles.link}
-            >
-              {linkedinLabel}
-            </a>
-          </div>
         </Reveal>
 
         {/* Footer */}
