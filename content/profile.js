@@ -11,11 +11,11 @@ export const profile = {
   firstName: "Akshayaa",
   lastName: "Prabakar",
   location: "New York, United States",
-  tagline: "Data, AI & Software Engineer · Portfolio 2026",
+  tagline: "Software Engineer @ The New York Times · Portfolio 2026",
 
   // Short line for the hero (kept tight + cinematic)
   heroRole:
-    "Data engineer building large-scale pipelines, warehousing, and cloud infrastructure, and a software & AI engineer bringing LLMs, RAG, and agentic systems to production on top of them. M.S. Computer Science, NYU 2026.",
+    "Software engineer at The New York Times. I build large-scale pipelines, warehousing, and cloud infrastructure, and bring LLMs, RAG, and agentic systems to production on top of them. M.S. Computer Science, NYU 2026.",
 
   // Longer generalized summary for the About section
   summary:
@@ -137,10 +137,20 @@ export const profile = {
   // --- Experience ----------------------------------------------------------
   experience: [
     {
+      company: "The New York Times",
+      role: "Software Engineer",
+      location: "New York, NY",
+      period: "Nov 2026 – Present",
+      points: [
+        "Software Engineer at The New York Times, building production software in New York.",
+      ],
+      tags: ["Software Engineering"],
+    },
+    {
       company: "CEARTscore",
       role: "Software Engineer (Intern to Full Time)",
       location: "New York, NY",
-      period: "Jan 2026 – Present",
+      period: "Jan 2026 – Nov 2026",
       points: [
         "Built a RAG system over vector databases with embedding workflows, and multi-agent LLM workflows that automated multi-step document analysis and content generation, cutting manual analysis effort significantly.",
         "Designed and automated a multi-source data pipeline on Azure processing ~1,000 documents, with PII reduction, validation, secure storage, and preprocessing for model training.",
