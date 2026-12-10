@@ -14,6 +14,7 @@ export default function Home() {
 
       <VideoIntro
         tagline={profile.tagline}
+        currentLine={profile.heroCurrent}
         firstName={profile.firstName}
         lastName={profile.lastName}
         role={profile.heroRole}

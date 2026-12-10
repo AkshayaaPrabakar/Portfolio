@@ -11,11 +11,12 @@ export const profile = {
   firstName: "Akshayaa",
   lastName: "Prabakar",
   location: "New York, United States",
-  tagline: "Software Engineer @ The New York Times · Portfolio 2026",
+  tagline: "Data, AI & Software Engineer",
+  heroCurrent: "Currently a software engineer at The New York Times",
 
   // Short line for the hero (kept tight + cinematic)
   heroRole:
-    "Software engineer at The New York Times. I build large-scale pipelines, warehousing, and cloud infrastructure, and bring LLMs, RAG, and agentic systems to production on top of them. M.S. Computer Science, NYU 2026.",
+    "Data engineer building large-scale pipelines, warehousing, and cloud infrastructure, and a software & AI engineer bringing LLMs, RAG, and agentic systems to production on top of them. M.S. Computer Science, NYU 2026.",
 
   // Longer generalized summary for the About section
   summary:

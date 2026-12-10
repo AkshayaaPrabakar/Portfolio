@@ -10,6 +10,7 @@ import styles from "./VideoIntro.module.css";
  *
  * Props:
  *  - tagline        small uppercase line above the name
+ *  - currentLine    quiet current-role line under the tagline
  *  - firstName      large stacked name (line 1)
  *  - lastName       large stacked name (line 2)
  *  - role           detailed subtitle/role copy
@@ -19,6 +20,7 @@ import styles from "./VideoIntro.module.css";
  */
 export default function VideoIntro({
   tagline = "Creative Developer",
+  currentLine,
   firstName = "Your",
   lastName = "Name",
   role = "Frontend engineer crafting immersive cinematic web experiences.",
@@ -114,6 +116,44 @@ export default function VideoIntro({
     };
   }, [syncBg]);
 
+  // Pause (and silence) the hero once it leaves the viewport.
+  useEffect(() => {
+    const root = rootRef.current;
+    if (!root) return;
+
+    const pauseBoth = () => {
+      const v = videoRef.current;
+      const bg = bgVideoRef.current;
+      if (!v) return;
+      v.pause();
+      bg?.pause();
+      setPlaying(false);
+    };
+
+    const playBoth = () => {
+      const v = videoRef.current;
+      const bg = bgVideoRef.current;
+      if (!v) return;
+      v.play().catch(() => setPlaying(false));
+      bg?.play().catch(() => {});
+      setPlaying(true);
+    };
+
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting && entry.intersectionRatio >= 0.4) {
+          playBoth();
+        } else {
+          pauseBoth();
+        }
+      },
+      { threshold: [0, 0.25, 0.4, 0.6, 1] }
+    );
+
+    io.observe(root);
+    return () => io.disconnect();
+  }, []);
+
   // --- Auto-hide the "Tap for sound" hint -----------------------------------
   useEffect(() => {
     if (!showHint) return;
@@ -148,6 +188,16 @@ export default function VideoIntro({
         duration: 1,
         ease: "power3.out",
       })
+        .from(
+          `.${styles.current}`,
+          {
+            autoAlpha: 0,
+            y: 16,
+            duration: 0.9,
+            ease: "power3.out",
+          },
+          "-=0.75"
+        )
         .from(
           `.${styles.nameLine}`,
           {
@@ -235,6 +285,9 @@ export default function VideoIntro({
         {/* Landing content */}
         <div className={styles.content} ref={contentRef}>
           <p className={`${styles.tagline} ${styles.animItem}`}>{tagline}</p>
+          {currentLine ? (
+            <p className={`${styles.current} ${styles.animItem}`}>{currentLine}</p>
+          ) : null}
 
           <h1 className={styles.name}>
             <span className={styles.nameMask}>
